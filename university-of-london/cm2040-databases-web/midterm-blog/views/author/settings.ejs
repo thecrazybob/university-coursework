@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Author Settings</title>
+    <link href="/style.css" rel="stylesheet">
+</head>
+<body class="bg-indigo-900 text-gray-300 min-h-screen p-8 font-sans">
+    <div class="max-w-2xl mx-auto bg-indigo-800 p-8 rounded-lg shadow-2xl border border-indigo-600">
+
+        <!-- title -->
+        <h1 class="text-4xl font-display font-bold mb-6 text-amber-400">Author Settings Page</h1>
+
+        <!-- settings form -->
+        <form action="/author/settings" method="POST" class="space-y-6">
+            <div>
+                <label for="blog_title" class="block text-sm font-medium text-amber-400 mb-2">Blog Title:</label>
+                <input type="text" id="blog_title" name="blog_title" value="<%= settings.blog_title %>" required
+                       class="mt-1 block w-full bg-indigo-700 text-gray-200 border-2 border-indigo-600 rounded-md p-3 focus:border-amber-400 focus:ring focus:ring-amber-400 focus:ring-opacity-50 transition duration-300">
+            </div>
+
+            <div>
+                <label for="author_name" class="block text-sm font-medium text-amber-400 mb-2">Author Name:</label>
+                <input type="text" id="author_name" name="author_name" value="<%= settings.author_name %>" required
+                       class="mt-1 block w-full bg-indigo-700 text-gray-200 border-2 border-indigo-600 rounded-md p-3 focus:border-amber-400 focus:ring focus:ring-amber-400 focus:ring-opacity-50 transition duration-300">
+            </div>
+
+            <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-indigo-900 font-bold py-3 px-4 rounded-md transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:ring-opacity-50">
+                Update Settings
+            </button>
+        </form>
+
+        <a href="/author" class="mt-6 inline-block text-amber-400 hover:text-amber-300 transition duration-300">Back to Author Home</a>
+
+        <%- include('../partials/_back_to_home') %>
+
+    </div>
+
+    <script>
+        // client-side form validation
+        document.querySelector('form').addEventListener('submit', function(e) {
+            const blogTitle = document.getElementById('blog_title').value.trim();
+            const authorName = document.getElementById('author_name').value.trim();
+
+            if (!blogTitle || !authorName) {
+                e.preventDefault();
+                alert('Both blog title and author name are required.');
+            }
+        });
+    </script>
+</body>
+</html>

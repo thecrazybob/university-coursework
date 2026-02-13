@@ -1,0 +1,9 @@
+venv/
+data/
+traffic_api/__pycache__/
+istanbul_traffic/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+static/*

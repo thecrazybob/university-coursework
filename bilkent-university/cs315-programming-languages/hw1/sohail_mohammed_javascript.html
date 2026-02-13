@@ -1,0 +1,64 @@
+<html>
+<head>
+<title>Scoping in Javascript</title>
+</head>
+<body>
+<script>
+var global = "I am defined globally";
+
+function subLevel1() {
+	
+	console.log("subLevel1():", global); // works because global variables can be accessed
+	
+	var varLevel1 = "I am defined in subLevel1()";
+
+	function subLevel2() {
+		
+		console.log("subLevel2():", varLevel1); // works since varLevel1 is in parent function
+		
+		let varLevel2 = "I am defined in subLevel2()";
+		
+		function subLevel3() {
+			
+			console.log("subLevel3():", varLevel1); // works since varLevel1 is in one of the parent functions
+			console.log("subLevel3():", varLevel2);	// works since varLevel2 is in parent function	
+			
+			const varLevel3 = "I am defined in subLevel3()";
+			
+			return varLevel3;
+		
+		}
+		
+		var varLevel3 = subLevel3();
+		console.log("subLevel2():", varLevel3); // works since value is returned from function
+
+	}
+
+	subLevel2();
+
+}
+
+function siblingLevel1() {
+
+	console.log("siblingLevel1:", varLevel1); // undefined error as varLevel1 is in sibling function
+
+}
+
+subLevel1();
+
+if (1) {
+	console.log("inside if:", global);
+	let varIf1 = 1;
+	const varIf2 = 2;
+	var varIf3 = 3;
+}
+
+// console.log(varIf1); // undefined
+// console.log(varIf2); // undefined
+console.log(varIf3); // Only 'var' type variables are available outside code blocks
+
+siblingLevel1();
+
+</script>
+</body>
+</html>

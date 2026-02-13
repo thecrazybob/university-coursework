@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>CS315 - HW2 - Javascript Example</title>
+</head>
+
+<body>
+  Refer to console for output
+  <script>
+    // 1. LOCATION OF TESTS
+
+    console.log("--- 1. LOCATION OF TESTS ---");
+    
+    // Pre-test loop
+    var i, j;
+  
+    i = 0;
+    
+    while (i < 10) { // Runs till i becomes 10
+      
+      console.log("Pre-test loop iteration " + i);
+      
+      i++;
+    }
+  
+    // Post-test loop (i = 10 at this point)
+    do {
+      console.log("Post-test loop iteration " + i); // Runs once since 
+post-test
+    }
+    while (i < 9); // Post-test condition fails - this should not run
+  
+    // end of 1. LOCATION OF TESTS
+    
+    // 2. LOOP CONTROL MECHANISMS
+
+    console.log("--- 2. LOOP CONTROL MECHANISMS ---");
+    
+    i = 0;
+    j = 0;
+  
+    OuterLoop:
+    while (i < 5) {
+
+      console.log("OuterLoop Iteration " + i);
+
+      InnerLoop:
+      while (j < 10) {
+        
+        if (j == 2) {
+          j++;
+          continue; // Skip iteration when j == 2
+        }
+        
+        if (i == 1 & j == 7) {
+          break OuterLoop; // Unconditional labeled exit for OuterLoop
+        }
+
+        console.log("  InnerLoop Iteration " + j);
+
+        j++;
+        
+      }
+
+      // Uncomment to break unconditionally after first iteration of 
+OuterLoop
+      // break;
+      
+      j = 0;
+      i++;
+    
+    }
+  
+    // end of 2. LOOP CONTROL MECHANISMS
+  
+  </script>
+</body>
+
+</html>

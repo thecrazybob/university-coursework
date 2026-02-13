@@ -1,0 +1,326 @@
+/* WORKING ON SLIDESHOW OF IMAGES ON FIRST PAGE */
+.display-bottomLeft {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%)
+
+}
+
+
+.slideContainer {
+    position: relative;
+    width: 80%;
+}
+
+.navDots {
+
+    /* TODO: Fix overwrriten CSS */
+    border-radius: 16px;
+    bottom: 40px;
+    left: 47%;
+
+    border-radius: 50%;
+    border: 1px solid #ccc !important;
+    background-color: transparent;
+
+    height: 13px;
+    width: 13px;
+    padding: 0;
+    position: relative;
+}
+
+.navDots:hover {
+    color: #000 !important;
+    background-color: #ccc !important;
+}
+
+.mySlides {
+    display: none;
+}
+
+.slideshowButtonLeft {
+    position: relative;
+    top: 50%;
+    left: 0;
+    transform: translate(0%, -50%);
+    -ms-transform: translate(-0%, -50%)
+}
+
+.slideshowButtonRight {
+    position: relative;
+    top: 50%;
+    right: 0;
+    transform: translate(0%, -50%);
+    -ms-transform: translate(-0%, -50%)
+}
+
+/* ***This is for the nav bar ( required for all pages)
+
+
+	we def need to edit this with our style and somehow add the dropdown menus in a nice way
+
+	* also significant part of judging i presume... 'interactability'?***
+
+	- Paul
+
+ */
+
+/* NEW NAV BAR ATTEMPT WITH DROPDOWN MENU */
+
+nav {
+    background-color: #333;
+}
+
+.nav {
+    overflow: hidden;
+    background-color: #333;
+    /* TODO: Have a generic default */
+    font-family: Arial;
+}
+
+/* Links inside the navbar */
+.nav a {
+    float: left;
+    font-size: 16px;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+/* The dropdown container */
+.dropdown {
+    float: left;
+    overflow: hidden;
+}
+
+/* Dropdown button */
+.dropdown .dropbtn {
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit;
+}
+
+/* Add a red background color to navbar links on hover */
+.nav a:hover, .dropdown:hover .dropbtn {
+    background-color: green;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+    float: none;
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+/* Add a grey background color to dropdown links on hover */
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.active {
+    background-color: #04AA6D;
+}
+
+/* END NEW DROPDOWN MENU ATTEMPT */
+
+
+/* ***styles used for vip reservations page***
+	* some of these and the FIRST one are used in the contact us page *
+
+	much more styling to do or extra elements if anyone would like
+
+*/
+
+
+/* Pretty sure this was only for the contact page, maybe remove */
+.namestyling {
+    float: left;
+    font-size: 20px;
+    padding-left: 20px;
+}
+
+
+.namesimg {
+    flex-basis: 40%;
+}
+
+
+.closingsContainer {
+
+    background: lightyellow;
+    width: 95%;
+    height: 30px;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+    border: 2px solid yellow;
+    border-radius: 25px;
+
+
+    display: flex;
+    /* TODO: Fix invalid property value 'left' */
+    align-items: left;
+    justify-content: left;
+}
+
+.container {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+.image {
+    flex-basis: 40%;
+    float: left;
+}
+
+
+.musicText {
+    position: relative;
+
+/ / top: 0;
+
+    width: 40%;
+    padding-left: 5%;
+    font-size: 20px;
+}
+
+.restaurantImage {
+    border-radius: 20px;
+}
+
+.restaurantText {
+/ / position: realtive;
+
+    width: 40%;
+    float: left;
+    font-size: 20px;
+    padding-left: 5%;
+}
+
+.ridesImage {
+    position: relative;
+
+/ / float: left;
+    padding-left: 5%;
+}
+
+.ridesText {
+    width: 40%;
+    padding-left: 5%;
+}
+
+.text {
+    width: 60%;
+    float: left;
+    font-size: 20px;
+    padding-left: 5%;
+}
+
+.parkHoursDaysText {
+    background: lightblue;
+    width: 90%;
+    height: 175px;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+
+
+.ticketsText {
+    background: lightblue;
+    width: 800px;
+    height: 600px;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+
+.groupButtonContainer button {
+    padding: 30px;
+    width: 100%; /* Set a width if needed */
+    display: block; /* Make the buttons appear below each other */
+}
+
+.linkButton {
+    background-color: white;
+    color: black;
+    border: 2px solid #4CAF50;
+    border-radius: 25px;
+    font-size: 40px;
+}
+
+.linkButton:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+
+/* this button does not do anything yet - 'buy/checkout' interface ideas? */
+.buyButton {
+    background-color: white;
+    color: black;
+    border: 2px solid #4CAF50;
+    font-size: 40px;
+}
+
+.buyButton:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.button {
+
+    /* the positioning of these still doesn't work how i'd like it to */
+    position: relative;
+
+    background-color: #ccc; /* Gray */
+    border: none;
+    color: white;
+    padding: 16px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+
+
+

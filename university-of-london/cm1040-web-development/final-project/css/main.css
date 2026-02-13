@@ -1,0 +1,21 @@
+/* Alpine: Hide till data is loaded */
+[x-cloak] {
+    display: none;
+}
+
+/* Hero: Background Image */
+#hero {
+    /* Source: https://unsplash.com/photos/nmTm7knUnqs */
+    background-image: url('/img/hero.jpg');
+}
+
+footer #social-icons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+footer #social-icons svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}

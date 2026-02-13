@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add User</title>
+    <link href="/style.css" rel="stylesheet">
+</head>
+<body class="bg-indigo-900 text-gray-300 min-h-screen p-8 font-sans">
+    <div class="max-w-md mx-auto bg-indigo-800 p-8 rounded-lg shadow-2xl border border-indigo-600">
+
+        <!-- title -->
+        <h1 class="text-4xl font-display font-bold mb-6 text-amber-400">Add User</h1>
+
+        <!-- new user form -->
+        <form action="add-user" method="post" class="space-y-4">
+            <div>
+                <label for="user" class="block text-sm font-medium text-amber-400 mb-2">User:</label>
+                <input id="user" type="text" name="user_name" required
+                       class="w-full bg-indigo-700 text-gray-200 border-2 border-indigo-600 rounded-md p-3 focus:border-amber-400 focus:ring focus:ring-amber-400 focus:ring-opacity-50 transition duration-300">
+            </div>
+
+            <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-indigo-900 font-bold py-3 px-4 rounded-md transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:ring-opacity-50">
+                Create a new user record
+            </button>
+        </form>
+
+        <%- include('./partials/_back_to_home') %>
+    </div>
+</body>
+</html>

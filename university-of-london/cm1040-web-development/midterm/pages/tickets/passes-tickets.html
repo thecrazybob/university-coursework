@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+
+        <title>Amusement Park</title>
+        <meta
+            name="description"
+            content="Team-developed amusement park website"
+        />
+        <link rel="stylesheet" type="text/css" href="../../assets/css/main.css" />
+    </head>
+
+    <body>
+        <div class="desktop-display">
+            <div class="nav">
+                <a href="../../index.html">Home</a>
+                <a href="../park-hours.html">Park Hours</a>
+                <div class="dropdown">
+                    <div class="active">
+                        <button class="dropbtn active">
+                            Tickets
+                            <i class="fa fa-caret-down"></i>
+                        </button>
+                    </div>
+                    <div class="dropdown-content">
+                        <a href="passes-tickets.html">Passes and Tickets</a>
+                        <a href="group-tickets.html">Group Tickets</a>
+                        <a href="vipres.html">VIP Reservation</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <button class="dropbtn">
+                        Experiences & Specials
+                        <i class="fa fa-caret-down"></i>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="../experiences/rides.html">Rides</a>
+                        <a
+                            href="../experiences/restaurant-dining.html"
+                            >Restaurants & Dining</a
+                        >
+                        <a href="../experiences/music-in-the-park.html"
+                            >Music in the Park</a
+                        >
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <button class="dropbtn">
+                        Plan a Visit
+                        <i class="fa fa-caret-down"></i>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="../plan-visit/park-information.html"
+                            >Park Information</a
+                        >
+                        <a href="../plan-visit/park-map.html">Park Map</a>
+                        <a href="vipres.html">VIP Reservation</a>
+                    </div>
+                </div>
+                <a style="float: right" href="../contact.html">Contact</a>
+            </div>
+
+            <!-- Below is the actual page stuffs -->
+            <!-- the css will hopefully make this very pretty, we will want some short interactiveness going into a "buy" menu -->
+
+            <h1>Passes and Tickets</h1>
+            <br />
+            <div class="container">
+                <div class="ticketsText" id="pre-seasonCheckoutForm">
+                    <h1>Season Pass</h1>
+                    <br />
+                    <p>Full access during the season</p>
+                    <p>General parking is included</p>
+                    <button
+                        style="top: 25%"
+                        class="button buyButton"
+                        onclick="openCheckoutForm('seasonCheckoutForm', 'pre-seasonCheckoutForm'), seasonResetCount()"
+                    >
+                        Reserve
+                    </button>
+                </div>
+                <div
+                    style="display: none"
+                    class="ticketsText"
+                    id="seasonCheckoutForm"
+                >
+                    <h1>Season Pass</h1>
+                    <br />
+                    <label for="fullName"><b>Name</b></label>
+                    <input
+                        type="text"
+                        placeholder="Enter Name"
+                        name="fullName"
+                        required
+                    />
+                    <br />
+                    <label for="email"><b>Email</b></label>
+                    <input
+                        type="text"
+                        placeholder="Enter Email"
+                        name="email"
+                        required
+                    />
+
+                    <div class="container">
+                        <p>Child ( under 13):</p>
+                        <button onclick="decrement('childCount')">-</button>
+                        <p id="childCount"></p>
+                        <button onclick="increment('childCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Teens ( 13 - 17):</p>
+                        <button onclick="decrement('teenCount')">-</button>
+                        <p id="teenCount"></p>
+                        <button onclick="increment('teenCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Adults ( 18+):</p>
+                        <button onclick="decrement('adultCount')">-</button>
+                        <p id="adultCount"></p>
+                        <button onclick="increment('adultCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Seniors ( 62+):</p>
+                        <button onclick="decrement('seniorCount')">-</button>
+                        <p id="seniorCount"></p>
+                        <button onclick="increment('seniorCount')">+</button>
+                    </div>
+
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('seasonCheckoutForm', 'orderConfirmation')"
+                    >
+                        Place Order
+                    </button>
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('seasonCheckoutForm', 'pre-seasonCheckoutForm')"
+                    >
+                        Cancel
+                    </button>
+                </div>
+                <div
+                    style="display: none"
+                    class="ticketsText"
+                    id="orderConfirmation"
+                >
+                    <h1>Season Pass</h1>
+                    <br />
+                    <p>Thank you for your order!</p>
+                    <br /><br />
+                    <p>We look forward to seeing you soon.</p>
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('orderConfirmation', 'pre-seasonCheckoutForm')"
+                    >
+                        Close
+                    </button>
+                </div>
+
+                <div class="ticketsText" id="pre-platinumCheckoutForm">
+                    <h1>Platinum Pass</h1>
+                    <br />
+                    <p>Preferred access during the season</p>
+                    <p>Preferred parking</p>
+                    <button
+                        style="top: 25%"
+                        class="button buyButton"
+                        onclick="openCheckoutForm('platinumCheckoutForm', 'pre-platinumCheckoutForm'), platinumResetCount()"
+                    >
+                        Reserve
+                    </button>
+                </div>
+                <div
+                    style="display: none"
+                    class="ticketsText"
+                    id="platinumCheckoutForm"
+                >
+                    <h1>Platinum Pass</h1>
+                    <br />
+                    <label for="fullName"><b>Name</b></label>
+                    <input
+                        type="text"
+                        placeholder="Enter Name"
+                        name="fullName"
+                        required
+                    />
+                    <br />
+                    <label for="email"><b>Email</b></label>
+                    <input
+                        type="text"
+                        placeholder="Enter Email"
+                        name="email"
+                        required
+                    />
+
+                    <div class="container">
+                        <p>Child ( under 13):</p>
+                        <button onclick="decrement('pChildCount')">-</button>
+                        <p id="pChildCount"></p>
+                        <button onclick="increment('pChildCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Teens ( 13 - 17):</p>
+                        <button onclick="decrement('pTeenCount')">-</button>
+                        <p id="pTeenCount"></p>
+                        <button onclick="increment('pTeenCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Adults ( 18+):</p>
+                        <button onclick="decrement('pAdultCount')">-</button>
+                        <p id="pAdultCount"></p>
+                        <button onclick="increment('pAdultCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Seniors ( 62+):</p>
+                        <button onclick="decrement('pSeniorCount')">-</button>
+                        <p id="pSeniorCount"></p>
+                        <button onclick="increment('pSeniorCount')">+</button>
+                    </div>
+
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('platinumCheckoutForm', 'platinumOrderConfirmation')"
+                    >
+                        Place Order
+                    </button>
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('platinumCheckoutForm', 'pre-platinumCheckoutForm')"
+                    >
+                        Cancel
+                    </button>
+                </div>
+                <div
+                    style="display: none"
+                    class="ticketsText"
+                    id="platinumOrderConfirmation"
+                >
+                    <h1>Platinum Pass</h1>
+                    <br />
+                    <p>Thank you for your order!</p>
+                    <br /><br />
+                    <p>We look forward to seeing you soon.</p>
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('platinumOrderConfirmation', 'pre-platinumCheckoutForm')"
+                    >
+                        Close
+                    </button>
+                </div>
+
+                <div class="ticketsText" id="pre-dayCheckoutForm">
+                    <h1>Day Pass</h1>
+                    <br />
+                    <p>Full access to the park for one day</p>
+                    <p>General parking is included</p>
+                    <button
+                        style="top: 25%"
+                        class="button buyButton"
+                        onclick="openCheckoutForm('dayCheckoutForm', 'pre-dayCheckoutForm'), dayResetCount()"
+                    >
+                        Reserve
+                    </button>
+                </div>
+                <div
+                    style="display: none"
+                    class="ticketsText"
+                    id="dayCheckoutForm"
+                >
+                    <h1>Day Pass</h1>
+                    <br />
+                    <label for="fullName"><b>Name</b></label>
+                    <input
+                        type="text"
+                        placeholder="Enter Name"
+                        name="fullName"
+                        required
+                    />
+                    <br />
+                    <label for="email"><b>Email</b></label>
+                    <input
+                        type="text"
+                        placeholder="Enter Email"
+                        name="email"
+                        required
+                    />
+
+                    <div class="container">
+                        <p>Child ( under 13):</p>
+                        <button onclick="decrement('dChildCount')">-</button>
+                        <p id="dChildCount"></p>
+                        <button onclick="increment('dChildCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Teens ( 13 - 17):</p>
+                        <button onclick="decrement('dTeenCount')">-</button>
+                        <p id="dTeenCount"></p>
+                        <button onclick="increment('dTeenCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Adults ( 18+):</p>
+                        <button onclick="decrement('dAdultCount')">-</button>
+                        <p id="dAdultCount"></p>
+                        <button onclick="increment('dAdultCount')">+</button>
+                    </div>
+                    <div class="container">
+                        <p>Seniors ( 62+):</p>
+                        <button onclick="decrement('dSeniorCount')">-</button>
+                        <p id="dSeniorCount"></p>
+                        <button onclick="increment('dSeniorCount')">+</button>
+                    </div>
+
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('dayCheckoutForm', 'dayOrderConfirmation')"
+                    >
+                        Place Order
+                    </button>
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('dayCheckoutForm', 'pre-dayCheckoutForm')"
+                    >
+                        Cancel
+                    </button>
+                </div>
+                <div
+                    style="display: none"
+                    class="ticketsText"
+                    id="dayOrderConfirmation"
+                >
+                    <h1>Day Pass</h1>
+                    <br />
+                    <p>Thank you for your order!</p>
+                    <br /><br />
+                    <p>We look forward to seeing you soon.</p>
+                    <button
+                        class="button buyButton"
+                        onclick="closeCheckoutForm('dayOrderConfirmation', 'pre-dayCheckoutForm')"
+                    >
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+        <script>
+            /* Opening the various checkout menus */
+
+            function openCheckoutForm() {
+                document.getElementById(arguments[0]).style.display = "block";
+                document.getElementById(arguments[1]).style.display = "none";
+            }
+
+            function closeCheckoutForm() {
+                document.getElementById(arguments[0]).style.display = "none";
+                document.getElementById(arguments[1]).style.display = "block";
+            }
+
+            /* Incrementing and decrementing the various ticket quantities */
+
+            function seasonResetCount() {
+                document.getElementById("childCount").value = 0;
+                document.getElementById("childCount").innerText = 0;
+
+                document.getElementById("teenCount").value = 0;
+                document.getElementById("teenCount").innerText = 0;
+
+                document.getElementById("adultCount").value = 0;
+                document.getElementById("adultCount").innerText = 0;
+
+                document.getElementById("seniorCount").value = 0;
+                document.getElementById("seniorCount").innerText = 0;
+            }
+
+            function platinumResetCount() {
+                document.getElementById("pChildCount").value = 0;
+                document.getElementById("pChildCount").innerText = 0;
+
+                document.getElementById("pTeenCount").value = 0;
+                document.getElementById("pTeenCount").innerText = 0;
+
+                document.getElementById("pAdultCount").value = 0;
+                document.getElementById("pAdultCount").innerText = 0;
+
+                document.getElementById("pSeniorCount").value = 0;
+                document.getElementById("pSeniorCount").innerText = 0;
+            }
+
+            function dayResetCount() {
+                document.getElementById("dChildCount").value = 0;
+                document.getElementById("dChildCount").innerText = 0;
+
+                document.getElementById("dTeenCount").value = 0;
+                document.getElementById("dTeenCount").innerText = 0;
+
+                document.getElementById("dAdultCount").value = 0;
+                document.getElementById("dAdultCount").innerText = 0;
+
+                document.getElementById("dSeniorCount").value = 0;
+                document.getElementById("dSeniorCount").innerText = 0;
+            }
+
+            function decrement() {
+                if (parseInt(document.getElementById(arguments[0]).value) > 0) {
+                    // less is not possible
+                    var newValue =
+                        parseInt(document.getElementById(arguments[0]).value) -
+                        1;
+                    document.getElementById(arguments[0]).value = newValue;
+                    document.getElementById(arguments[0]).innerText = newValue;
+                }
+            }
+
+            function increment() {
+                if (
+                    parseInt(document.getElementById(arguments[0]).value) < 14
+                ) {
+                    // more than this should be group
+                    var newValue =
+                        parseInt(document.getElementById(arguments[0]).value) +
+                        1;
+                    document.getElementById(arguments[0]).value = newValue;
+                    document.getElementById(arguments[0]).innerText = newValue;
+                }
+            }
+        </script>
+    </body>
+</html>

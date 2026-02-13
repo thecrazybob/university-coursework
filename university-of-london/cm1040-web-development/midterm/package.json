@@ -1,0 +1,10 @@
+{
+  "name": "uol-webdevmidterm",
+  "version": "1.0.0",
+  "description": "Midterm team amusement park website.",
+  "main": "index.html",
+  "dependencies": {
+    "prettier": "^2.8.1"
+  },
+  "devDependencies": {}
+}

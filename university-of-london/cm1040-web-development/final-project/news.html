@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News | Pirate Party</title>
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="manifest" href="/img/site.webmanifest">
+    <link rel="mask-icon" href="/img/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="/img/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+    <!-- Stylesheets -->
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,500&display=swap" rel="stylesheet">
+        <!-- TailwindCSS 3.x
+        Using a <script> tag since its the recommended way in TailwindCSS's documentation:
+            https://tailwindcss.com/docs/installation/play-cdn
+        -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="css/main.css">
+    <!-- Scripts -->
+        <!-- Alpine 3.x -->
+        <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+        <!-- Handlebars 4.x -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.7/handlebars.min.js"></script>
+        <!-- Tailwind CSS config -->
+        <script>
+            tailwind.config = {
+              theme: {
+                fontFamily: {
+                    'sans': ['"Exo 2"', 'Inter', 'Helvetica', 'Arial', 'sans-serif'],
+                }
+              }
+            }
+        </script>
+    <!-- /Scripts -->
+</head>
+<body>
+    <!-- Header -->
+    <header></header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Content -->
+        <div class="py-16 max-w-7xl px-16 md:px-24 flex flex-col gap-y-12 mx-auto">
+
+            <!-- Title -->
+            <section class="flex flex-col text-center gap-y-2">
+                <span class="uppercase font-semibold tracking-wider text-blue-500">News</span>
+                <h2 class="text-4xl font-bold text-gray-900 capitalize">Latest from the Pirate Party</h2>
+                <p class="text-gray-700">Get to know all about the Pirate Party</p>
+            </section>
+
+            <!-- Featured News -->
+            <article class="rounded-md overflow-hidden border shadow">
+                <picture>
+                    <img class="aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2670&q=80" alt="Digital illustration showing gaming devices and a keyboard">
+                </picture>
+                <div class="flex flex-col gap-y-2 p-4">
+                    <h3 class="text-2xl font-medium">
+                        Pirate Party Takes Home First Place at Local CS:GO Tournament
+                    </h3>
+                    <p class="text-gray-500">
+                        After a grueling day of matches, Pirate Party emerged victorious at the local CS:GO tournament, thanks to their exceptional teamwork and communication.
+                    </p>
+                    <a class="text-blue-500 underline underline-offset-2 hover:text-blue-400" href="single.html">
+                        Read more
+                    </a>
+                </div>
+            </article>
+
+            <!-- Latest News -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Article Box -->
+                <article class="rounded-md overflow-hidden border shadow">
+                    <picture>
+                        <!-- https://unsplash.com/photos/lfQyS-TnqEg -->
+                        <img class="aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1548003693-b55d51032288?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2670&q=80" alt="selective focus photography of two persons playing game in front of monitors">
+                    </picture>
+                    <div class="flex flex-col gap-y-2 p-4">
+                        <h3 class="text-2xl font-medium">
+                            Interview with Captain Hook: The Leader of Pirate Party
+                        </h3>
+                        <p class="text-gray-500">
+                            In this exclusive interview, we sit down with Captain Hook to discuss his role as the leader of Pirate Party, his strategies for leading the team to victory, and his favorite moments from past matches.
+                        </p>
+                        <a class="text-blue-500 underline underline-offset-2 hover:text-blue-400" href="single.html">
+                            Read more
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article Box -->
+                <article class="rounded-md overflow-hidden border shadow">
+                    <picture>
+                        <img class="aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2671&q=80" alt="Gaming controller under neon lights">
+                    </picture>
+                    <div class="flex flex-col gap-y-2 p-4">
+                        <h3 class="text-2xl font-medium">
+                            Pirate Party Announces New Sponsorship Deal
+                        </h3>
+                        <p class="text-gray-500">
+                            Pirate Party is proud to announce our new partnership with XYZ Gaming, who will be providing us with the latest gaming equipment and sponsoring our team for upcoming tournaments.
+                        </p>
+                        <a class="text-blue-500 underline underline-offset-2 hover:text-blue-400" href="single.html">
+                            Read more
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Article Box -->
+                <article class="rounded-md overflow-hidden border shadow">
+                    <picture>
+                        <!-- https://unsplash.com/photos/ryRU-cd1yas -->
+                        <img class="aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1558008258-7ff8888b42b0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3431&q=80" alt="group of people playing online games">
+                    </picture>
+                    <div class="flex flex-col gap-y-2 p-4">
+                        <h3 class="text-2xl font-medium">
+                            Join Pirate Party for Our First Community Tournament
+                        </h3>
+                        <p class="text-gray-500">
+                            We're excited to host our first community tournament, where fans and followers can team up with Pirate Party members and compete against each other in a fun and friendly environment.
+                        </p>
+                        <a class="text-blue-500 underline underline-offset-2 hover:text-blue-400" href="single.html">
+                            Read more
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer></footer>
+
+    <!-- Before end of body Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

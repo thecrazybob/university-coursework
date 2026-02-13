@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Article</title>
+    <link href="/style.css" rel="stylesheet">
+</head>
+<body class="bg-indigo-900 text-gray-300 min-h-screen p-8 font-sans">
+    <div class="max-w-4xl mx-auto bg-indigo-800 p-8 rounded-lg shadow-2xl border border-indigo-600">
+        <nav class="mb-8">
+            <a href="/author" class="text-amber-400 hover:text-amber-300 transition duration-300">← Back to Author Home</a>
+        </nav>
+
+        <!-- title -->
+        <h1 class="text-4xl font-display font-bold mb-6 text-amber-400">Edit Article</h1>
+
+        <!-- helpful info -->
+        <div class="mb-6 text-sm text-indigo-300 italic">
+            <p>Posted on: <%= new Date(article.created_at).toLocaleString() %></p>
+            <p>Last Revision: <%= new Date(article.last_modified).toLocaleString() %></p>
+        </div>
+
+        <!-- edit form -->
+        <form action="/author/edit/<%= article.article_id %>" method="POST" class="space-y-6">
+            <div>
+                <label for="title" class="block text-lg font-medium text-amber-400 mb-2">Article Title:</label>
+                <input type="text" id="title" name="title" value="<%= article.title %>" required
+                       class="w-full bg-indigo-700 text-gray-200 border-2 border-indigo-600 rounded-md p-3 focus:border-amber-400 focus:ring focus:ring-amber-400 focus:ring-opacity-50 transition duration-300">
+            </div>
+
+            <div>
+                <label for="content" class="block text-lg font-medium text-amber-400 mb-2">Article Content:</label>
+                <textarea id="content" name="content" rows="15" required
+                          class="w-full bg-indigo-700 text-gray-200 border-2 border-indigo-600 rounded-md p-3 focus:border-amber-400 focus:ring focus:ring-amber-400 focus:ring-opacity-50 transition duration-300"><%= article.content %></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-indigo-900 font-bold py-3 px-4 rounded-md transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:ring-opacity-50">
+                Submit
+            </button>
+        </form>
+
+        <%- include('../partials/_back_to_home') %>
+
+    </div>
+
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            const title = document.getElementById('title').value.trim();
+            const content = document.getElementById('content').value.trim();
+
+            if (!title || !content) {
+                e.preventDefault();
+                alert('Both title and content are required to complete your masterpiece.');
+            }
+        });
+    </script>
+</body>
+</html>

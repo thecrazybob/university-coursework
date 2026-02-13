@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store | Pirate Party</title>
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="manifest" href="/img/site.webmanifest">
+    <link rel="mask-icon" href="/img/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="/img/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+    <!-- Stylesheets -->
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,500&display=swap" rel="stylesheet">
+        <!-- TailwindCSS 3.x
+        Using a <script> tag since its the recommended way in TailwindCSS's documentation:
+            https://tailwindcss.com/docs/installation/play-cdn
+        -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="css/main.css">
+    <!-- Scripts -->
+        <!-- Alpine 3.x -->
+        <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+        <!-- Handlebars 4.x -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.7/handlebars.min.js"></script>
+        <!-- Tailwind CSS config -->
+        <script>
+            tailwind.config = {
+              theme: {
+                fontFamily: {
+                    'sans': ['"Exo 2"', 'Inter', 'Helvetica', 'Arial', 'sans-serif'],
+                }
+              }
+            }
+        </script>
+    <!-- /Scripts -->
+</head>
+<body>
+    <!-- Header -->
+    <header></header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Content -->
+        <div class="py-16 max-w-7xl px-16 md:px-24 flex flex-col gap-y-12 mx-auto">
+
+            <!-- Title -->
+            <section class="flex flex-col text-center gap-y-2">
+                <span class="uppercase font-semibold tracking-wider text-blue-500">Store</span>
+                <h2 class="text-4xl font-bold text-gray-900 capitalize">Merch &amp; Goodies</h2>
+                <p class="text-gray-700">Get to know all about the Pirate Party</p>
+            </section>
+
+            <!-- Products -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Product -->
+                <article class="overflow-hidden">
+                    <div class="overflow-hidden border shadow rounded-2xl">
+                        <picture>
+                            <!-- https://unsplash.com/photos/KUK-Z5aHjbg -->
+                            <img class="w-full aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1525107372716-1a85946c5dff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80" alt="A candid photo of a young woman and toddler together at home">
+                        </picture>
+                    </div>
+                    <div class="flex flex-col gap-y-2 py-2">
+                        <div class="text-gray-500 flex items-center justify-between gap-x-2">
+                            <div class="flex gap-x-2 items-center">
+                                <span>Blue</span>
+                                <div aria-hidden="true" class="py-2 bg-blue-500 w-4 h-4 rounded-full"></div>
+                            </div>
+                            <button class="hover:text-gray-600" data-x-data type="button" data-x-bind="{['data-x-on:click']() { $store.cart.addToCart({
+                                name: 'Blue Hoodie Limited Edition',
+                                price: 89,
+                                image: 'https://images.unsplash.com/photo-1622184813569-fd027b7c520f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3417&q=80'
+                            }) } }">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="flex items-center justify-between">
+                        <h3 class="text-2xl font-medium">
+                            Blue Hoodie Limited Edition
+                        </h3>
+                        <span class="text-gray-700 text-xl">
+                            $89
+                        </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product -->
+                <article class="overflow-hidden">
+                    <div class="overflow-hidden border shadow rounded-2xl">
+                        <picture>
+                            <!-- https://unsplash.com/photos/OXA1tguIvmU -->
+                            <img class="w-full aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1622184813569-fd027b7c520f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3417&q=80" alt="person holding a playstation controller with both hands">
+                        </picture>
+                    </div>
+                    <div class="flex flex-col gap-y-2 py-2">
+                        <div class="text-gray-500 flex items-center justify-between">
+                            <div class="flex gap-x-2 items-center">
+                                <span>Indigo</span>
+                                <div aria-hidden="true" class="py-2 bg-indigo-500 w-4 h-4 rounded-full"></div>
+                            </div>
+                            <button class="hover:text-gray-600" data-x-data type="button" data-x-bind="{['data-x-on:click']() { $store.cart.addToCart({
+                                name: 'PS5 Controller Skin',
+                                price: 49,
+                                image: 'https://images.unsplash.com/photo-1622184813569-fd027b7c520f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3417&q=80'
+                            }) } }">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="flex items-center justify-between">
+                        <h3 class="text-2xl font-medium">
+                            PS5 Controller Skin
+                        </h3>
+                        <span class="text-gray-700 text-xl">
+                            $49
+                        </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product -->
+                <article class="overflow-hidden">
+                    <div class="overflow-hidden border shadow rounded-2xl">
+                        <picture>
+                            <!-- https://unsplash.com/photos/0tkFBsoYM6M -->
+                            <img class="w-full aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1636489895903-931c009d3574?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2672&q=80" alt="gaming mouse on a gaming mousepad">
+                        </picture>
+                    </div>
+                    <div class="flex flex-col gap-y-2 py-2">
+                        <div class="text-gray-500 flex items-center justify-between gap-x-2">
+                            <div class="flex gap-x-2 items-center">
+                                <span>Black</span>
+                                <div class="py-2 bg-black w-4 h-4 rounded-full"></div>
+                            </div>
+                            <p>Out of stock!</p>
+                        </div>
+                        <div class="flex items-center justify-between">
+                        <h3 class="text-2xl font-medium">
+                            Gaming Mousepad
+                        </h3>
+                        <span class="text-gray-700 text-xl">
+                            $29
+                        </span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer></footer>
+
+    <!-- Before end of body Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

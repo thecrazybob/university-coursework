@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	
+	<title>Amusement Park</title>
+	<meta name="description" content="Team-developed amusement park website">
+	<meta name="keywords" content="Amusement park, theme park">
+	<meta name="author" content="WebDev Team UPDATE">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="refresh" content="600">
+	<link rel="stylesheet" type="text/css" href="../../StyleSheets/main.css" />
+
+</head>
+<body>
+	<div class="mobile-display">
+		<bar>
+			<lis><a href="../passesandtickets.html">Tickets</a></lis>
+			<lis><a href="../../index.html">Home</a></lis>
+			<lis><a href="../../MobileMenus/mainMenu.html">Menu</a></lis>
+		</bar>
+		<br><br><br>
+		<div class="container">
+			<div class="text">
+				<h1>Day Pass</h1>
+				<div class="image">
+					<img src="" alt="background image">
+					<!-- SRC="" -->
+				</div>
+				<br><br>
+				<div class="buyButton">
+					<button type="button">- Reserve -</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+
+</html>

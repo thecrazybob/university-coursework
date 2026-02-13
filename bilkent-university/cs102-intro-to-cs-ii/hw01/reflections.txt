@@ -1,0 +1,20 @@
+CS102 - Section #3
+Mohammed Sohail 22001513
+14th February 2021
+Took a total of 1 hour and 45 minutes (a more accurate time frame can be seen through my Git commits)
+Should be "working"
+
+## Log
+- Created a new Java project using VSCode
+- Renamed the automatically created App class to HangmanTester and created a new class called HangmanTester
+- Downloaded the pieces of code provided and selected the options with efficient programming usage and better comments
+- Copied and pasted the selected options into the new "Hangman" class.
+- Refactored the code and comments (specifically focused on harmony throughout the code - code and comment styling)
+- Go through the code in both classes and see if anything is missing.
+- Fix and errors reported by the IDE.
+- Changed the "chooseSecretWord()" method to private
+- The tryThis() method was comparing lowercase alphabets to uppercase so I matched the cases as well
+- Implemented check inside tryThis() method for isGameOver()
+- The secretWord property is being printed out to the user for development purposes.
+- Changed isGameOver() method as it was comparing two StringBuffer variables which wasn't working. Now it is comparing the length of alpabets in knownSoFar to secretWord property.
+- Tested the class by trying wrong 6 times, using invalid characters and by typing all the correct characters.

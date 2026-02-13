@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report | Pirate Party</title>
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="manifest" href="/img/site.webmanifest">
+    <link rel="mask-icon" href="/img/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="/img/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+    <!-- Stylesheets -->
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,500&display=swap" rel="stylesheet">
+        <!-- TailwindCSS 3.x
+        Using a <script> tag since its the recommended way in TailwindCSS's documentation:
+            https://tailwindcss.com/docs/installation/play-cdn
+        -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="css/main.css">
+    <!-- Scripts -->
+        <!-- Alpine 3.x -->
+        <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+        <!-- Handlebars 4.x -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.7/handlebars.min.js"></script>
+        <!-- Tailwind CSS config -->
+        <script>
+            tailwind.config = {
+              theme: {
+                fontFamily: {
+                    'sans': ['"Exo 2"', 'Inter', 'Helvetica', 'Arial', 'sans-serif'],
+                }
+              }
+            }
+        </script>
+    <!-- /Scripts -->
+</head>
+<body>
+    <!-- Header -->
+    <header></header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Content -->
+        <div class="py-16 max-w-5xl px-16 md:px-24 flex flex-col gap-y-12 mx-auto leading-8">
+
+            <!-- Title -->
+            <section class="flex flex-col text-center gap-y-2">
+                <span class="uppercase font-semibold tracking-wider text-blue-500">CM1040 Final Report</span>
+                <h2 class="text-4xl font-bold text-gray-900 capitalize">Name: Mohammed Sohail</h2>
+            </section>
+
+            <!-- Content -->
+            <!-- Structure -->
+            <ol class="flex flex-col gap-y-10 list-decimal text-gray-800">
+                <!--
+                    1. Introduction:
+                        What is the essential story being told by your site and what type of structure did you choose
+                        to implement?
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Introduction:</h3>
+                    <p>I built the site for an e-sports gaming clan that I used to play for in senior high school.
+                        The clan is named Pirate Party and they are a professional gaming clan that competes in
+                        tournaments and leagues. The site represents the clan and its members. The site is structured
+                        in a way that it is easy to navigate and understand. The site is also responsive and works
+                        on all devices. The site consists of 5 pages:</p>
+                    <ul class="list-disc list-inside">
+                        <li>Home</li>
+                        <li>News</li>
+                        <li>Team</li>
+                        <li>Events</li>
+                        <li>Store</li>
+                    </ul>
+                    <p>The home page gives an overview of the clan, the latest news and events, and the latest
+                        merchandise. The news page shows all the news articles that have been posted on the site.
+                        The team page shows all the members of the clan and their roles. The events page shows all
+                        the events that the clan has participated in and any future planned events with a countdown timer. The store page shows all the merchandise that
+                        the clan has to offer.
+
+                        Each page has the same header and footer elements. The header contains the logo of the clan and
+                        the navigation links. The footer contains the social media links of the clan. The navigation
+                        links are also present in the footer. The header also has a shopping cart icon that opens up the
+                        shopping cart sidebar. The shopping cart sidebar shows all the items that have been added to the
+                        cart.
+                    </p>
+                </li>
+                <!--
+                    2. Inspiration:
+                        State 3 things that have inspired you when creating your website (e.g. guest speakers,
+                        websites, artists, blogs).
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Inspiration:</h3>
+                    <ol class="list-disc list-inside">
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://blog.counter-strike.net">Counter Strike's Blog</a>
+                            <p>For the news section on the home page and the news page on the website, I took my inspiration from the official Counter Strike's blog.
+                                Their blog is one of the most popular among the CS:GO community. I wanted to make a news section on my website that would be similar to
+                                the official Counter Strike's blog. I also wanted to make the news section on my website look like a blog. I took the simplificity of the
+                                blog and implemented it on my website.
+                            </p>
+                        </li>
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://cloud9.gg/home/">Cloud9's Website</a>
+                            <p>Cloud9 is one of the most recognized clans in the esports community and as I was making a website for an esports clan, I took inspiration from Cloud9's website
+                                to create a sitemap for Pirate Party's website. I also took inspiration from Cloud9's website to create the team page on my website.
+                            </p>
+                        </li>
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://www.redbubble.com/shop/cloud+9">Redbubble's Store</a>
+                            <p>Redbubble has a simple store for buying a clan's merchandise. I wanted to include the ability to add store items to a cart and calculate a total
+                                price for the items in the cart. I took inspiration from Redbubble's store to create the store page on my website.
+                            </p>
+                        </li>
+                    </ol>
+                </li>
+                <!--
+                    3. Accessibility:
+                        State 3 ways in which your site is accessible.
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Accessibility:</h3>
+                    <ol class="list-disc list-inside">
+                        <li>
+                            <h4 class="inline font-semibold">Buttons have a text representation for screen-readers</h4>
+                            <p>
+                                The buttons on the website such as the one in the header that opens the shopping cart and
+                                the buttons in the footer that acts as social media links have been provided with a text
+                                representation for screen-readers. This is done by using the sr-only Tailwind CSS class that
+                                hides the element visually but makes it available to screen-readers.
+                            </p>
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Decorative icons are hidden using aria attributes</h4>
+                            <p>
+                                Throughout the website, SVG icons were used for decorative purposes. However, these SVG icons do not mean
+                                anything to screen-readers. To make sure that screen-readers do not read out the SVG icons, aria-hidden
+                                attributes were added to the SVG icons.
+                            </p>
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Good contrast ratio</h4>
+                            <p>
+                                The contrast ratio of the website is good. The contrast ratio of the text on the website allows
+                                people with low vision to read the text easily. The contrast ratio of the buttons on the website
+                                allows people with low vision to easily identify the buttons. The contrast ratio of the links on
+                                the website allows people with low vision to easily identify the links. The contrast ratio was tested
+                                using Chrome's Lighthouse tool.
+                            </p>
+                        </li>
+                    </ol>
+                </li>
+                <!--
+                    4. Usability:
+                        State 3 ways in which you considered the usability of your site.
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Usability:</h3>
+                    <ol class="list-disc list-inside">
+                        <li>
+                            <h4 class="inline font-semibold">Provide appropriate spacing between sections and elements</h4>
+                            <p>
+                                The spacing between sections and elements on the website is appropriate. The menu items have been
+                                spaced out so that they are easily clickable. Different sections on the website have been spaced out
+                                using the CSS gap property so that they are easily distinguishable.
+                            </p>
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Hover and focus styling</h4>
+                            <p>
+                                Clickable elements of the website such as buttons and anchors have been provided styling on hover and focus.
+                                This styling allows users to easily identify clickable elements on the website. The styling also allows
+                                users to easily identify the element that is currently focused.
+                            </p>
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Text to image ratio</h4>
+                            <p>
+                                The content on the website has been matched up with the images to provide a good ratio between them.
+                                Since the website is for an esports clan, the text to image ratio is significant since users do not
+                                want it to be too text heavy or too image heavy.
+                            </p>
+                        </li>
+                    </ol>
+                </li>
+                <!--
+                    5. Learning:
+                        State 3 things you had to learn or find out to create your site. How did you achieve that?
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Learning:</h3>
+                    <ol class="list-disc list-inside">
+                        <li>
+                            <h4 class="inline font-semibold">Grids and flexboxes</h4>
+                            <p>
+                                I had to learn how to use grids and flexboxes to position elements on the website. I achieved this by
+                                reading the documentation on the Tailwind CSS website and by watching YouTube videos on the topic.
+                                Grids allowed me to layout components such as the news articles on the news page and flexboxes allowed me to create the
+                                responsive layouts throughout the website.
+                            </p>
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Using Handlebars and Alpine.js</h4>
+                            <p>
+                                I used the Handlebars library to dynamically render the header and footer of the website so I can keep
+                                the header and footer consistent across all pages. I used Alpine.js to create the shopping cart, the mobile
+                                menu and add some interactivity to the website. I learned how to use Handlebars and Alpine.js by reading
+                                the documentation on their respective websites, going through issues on Stackoverflow and watching the videos
+                                on Coursera.
+                            </p>
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Positioning fixed elements</h4>
+                            <p>
+                                I learned how to position fixed elements on the website. I achieved this by reading the documentation
+                                on the Tailwind CSS website and Mozilla's MDN. I used fixed positioning to
+                                position the shopping cart and the mobile menu.
+                            </p>
+                        </li>
+                    </ol>
+                </li>
+                <!--
+                    6. Evaluation I:
+                        What aspects of your work do you think were particularly successful? Why?
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Evaluation I:</h3>
+                    <p>
+                        I was able to layout the website using flexboxes and grids. This helped me create a responsive layout
+                        for the website. I was also able to use Tailwind CSS to create the website. I was not sure if I would
+                        be able to use advanced JS libraries such as Alpine.js to add interactivity to the website. However,
+                        the official documentation and examples helped me create the shopping cart and the mobile menu.
+                    </p>
+                    <p>I kept the same colour scheme and design system on all of the pages which came out great. The pages represent
+                        the same entity and they do not differ in design. Tailwind CSS helped me with this since they provide a colour
+                        palette which helps in staying consistent with the colour scheme.
+                    </p>
+                </li>
+                <!--
+                    7. Evaluation II:
+                        What aspects of your work could be improved? How might you do things differently another
+                        time?
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Evaluation II:</h3>
+                    <p>
+                        My wireframes were not detailed enough which led to me having to make changes to the design of the website
+                        after I had already started working on it. I should have made more detailed wireframes so that I could
+                        have a better idea of how the website would look like.
+                    </p>
+                    <p>
+                        The website also lacks animations which would have made it more interactive. I could have used a JS library
+                        to add a carousel or something similar to the website.
+                    </p>
+                </li>
+                <!--
+                    8. Resources:
+                        What resources did you use in your work? List any sources of information, libraries, plugins,
+                        code or tools (you should also indicate inclusions from other sources within your code using
+                        comments)
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Resources:</h3>
+                    <ol class="list-disc list-inside">
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://simpleicons.org/">SimpleIcons</a>
+                            <p>
+                                I used SimpleIcons to get the icons for the social media links in the footer and the team page.
+                            </p>
+                        </li>
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://unsplash.com/">Unsplash</a>
+                            <p>
+                                I used Unsplash for all the images on the website.
+                            </p>
+                        </li>
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://alpinejs.dev/">Alpine.js</a>
+                            <p>
+                                I used Alpine.js - a JS library - to create the shopping cart, the mobile menu, the countdown timer on events page and the ability to toggle elements on events page.
+                            </p>
+                        </li>
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://tailwindcss.com/">Tailwind CSS</a>
+                            <p>
+                                Tailwind CSS is a utility-first CSS framework. I used Tailwind CSS to write CSS classes throughout the website.
+                            </p>
+                        </li>
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://handlebarsjs.com/">Handlebarsjs</a>
+                            <p>
+                                Handlebarsjs is a templating library. I used Handlebarsjs to dynamically render the header and footer of the website.
+                            </p>
+                        </li>
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://heroicons.com/">Heroicons</a>
+                            <p>
+                                Non-social media icons on the website are from Heroicons. This includes the shopping bag icon and the icons used on the home page.
+                            </p>
+                        </li>
+                        <li>
+                            <a class="text-blue-500 hover:text-blue-600 focus:text-blue-600 focus:ring-blue-600 focus:ring-2 focus:rounded" target="_blank" href="https://www.flaticon.com/free-icons/pirate/">Flaticon</a>
+                            <p>
+                                The favicon and the logo of the website are from Flaticon.
+                            </p>
+                        </li>
+                    </ol>
+                </li>
+                <!--
+                    9. Appendices:
+                        Site map (if useful), wireframes and mock-ups
+                -->
+                <li>
+                    <h3 class="text-2xl font-medium underline underline-offset-8 pb-2">Appendices:</h3>
+                    <ol class="list-decimal list-inside">
+                        <li>
+                            <h4 class="inline font-semibold">Sitemap</h4>
+                            <img src="img/report/sitemap.png" alt="the sitemap of the website">
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Wireframe: Homepage</h4>
+                            <img src="img/report/homepage.png" alt="the sitemap of the website">
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Wireframe: News</h4>
+                            <img src="img/report/news.png" alt="the sitemap of the website">
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Wireframe: News Article</h4>
+                            <img src="img/report/article.png" alt="the sitemap of the website">
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Wireframe: Team</h4>
+                            <img src="img/report/team.png" alt="the sitemap of the website">
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Wireframe: Events</h4>
+                            <img src="img/report/events.png" alt="the sitemap of the website">
+                        </li>
+                        <li>
+                            <h4 class="inline font-semibold">Wireframe: Store</h4>
+                            <img src="img/report/store.png" alt="the sitemap of the website">
+                        </li>
+                    </ol>
+                </li>
+            </ol>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer></footer>
+
+    <!-- Before end of body Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

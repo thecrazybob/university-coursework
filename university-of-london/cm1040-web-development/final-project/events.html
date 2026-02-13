@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | Pirate Party</title>
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="manifest" href="/img/site.webmanifest">
+    <link rel="mask-icon" href="/img/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="/img/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+    <!-- Stylesheets -->
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,500&display=swap" rel="stylesheet">
+        <!-- TailwindCSS 3.x
+        Using a <script> tag since its the recommended way in TailwindCSS's documentation:
+            https://tailwindcss.com/docs/installation/play-cdn
+        -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="css/main.css">
+    <!-- Scripts -->
+        <!-- Alpine 3.x -->
+        <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+        <!-- Handlebars 4.x -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.7/handlebars.min.js"></script>
+        <!-- Tailwind CSS config -->
+        <script>
+            tailwind.config = {
+              theme: {
+                fontFamily: {
+                    'sans': ['"Exo 2"', 'Inter', 'Helvetica', 'Arial', 'sans-serif'],
+                }
+              }
+            }
+        </script>
+    <!-- /Scripts -->
+</head>
+<body>
+    <!-- Header -->
+    <header></header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Content -->
+        <div class="py-16 max-w-7xl px-16 md:px-24 flex flex-col gap-y-12 mx-auto">
+
+            <!-- Title -->
+            <section class="flex flex-col text-center gap-y-2">
+                <span class="uppercase font-semibold tracking-wider text-blue-500">Events</span>
+                <h2 class="text-4xl font-bold text-gray-900 capitalize">Our Next Games</h2>
+                <p class="text-gray-700">Stay up-to-date with the latest events and matches</p>
+            </section>
+
+            <div class="flex flex-col gap-y-6">
+
+                <!-- Events -->
+                <div
+                    data-x-data="{
+                        countdownTimer() {
+                            // Calculate the difference
+                            const endDate = new Date(this.endDate).getTime();
+                            const now = new Date().getTime();
+                            const distance = endDate - now;
+
+                            // Calculate the days, hours, minutes and seconds
+                            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                            // Update the countdown
+                            this.countdown = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+
+                            // If the countdown is over, stop the timer
+                            if (distance < 0) {
+                                clearInterval(this.countdownInterval);
+                                this.countdown = 'Event is in the past';
+                            }
+                        },
+                        startCountdown() {
+                            // Set the date we're counting down to
+                            this.countdownInterval = setInterval(this.countdownTimer.bind(this), 1000);
+                        },
+                        pastEvents: false,
+                        countdown: '',
+                        countdownInterval: null,
+                        endDate: '2023-05-22T23:59:59',
+                        init() {
+                            this.startCountdown();
+                        }
+                    }"
+                    class="grid gap-y-2"
+                >
+
+                    <!-- Single Event -->
+                    <article class="grid grid-flow-row lg:grid-flow-col items-center bg-gradient-to-r from-blue-500 to-purple-600 rounded-md border overflow-hidden drop-shadow">
+                        <div class="flex flex-col gap-y-2 p-4">
+                            <!-- Title -->
+                            <h3 class="text-lg lg:text-2xl font-medium text-gray-200">CS:GO Europe Tournament</h3>
+                            <!-- Description -->
+                            <p class="text-gray-200">
+                                The CS:GO Europe Tournament is set to kick off next month, featuring some of the best Counter-Strike: Global Offensive teams from across Europe. This year's tournament promises to be an exciting event, with a prize pool of over $500,000 up for grabs.
+                            </p>
+                            <!-- Date -->
+                            <time class="text-gray-200 font-medium" datetime="2023-05-23">23rd May 2023</time>
+                            <!-- Watch Button -->
+                            <p class="text-gray-200 font-medium">Starting in <span data-x-text="countdown"></span></p>
+                        </div>
+                        <!-- Featured Image -->
+                        <picture>
+                            <!-- https://unsplash.com/photos/_GgQgHr8aek -->
+                            <img class="aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1558008322-9793c57cb73b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3262&q=80" alt="people sitting on chairs inside building">
+                        </picture>
+                    </article>
+
+                    <!-- Single Event -->
+                    <article data-x-show="pastEvents" class="grid grid-flow-row lg:grid-flow-col items-center bg-gradient-to-r from-blue-500 to-purple-600 rounded-md border overflow-hidden drop-shadow">
+                        <div class="flex flex-col gap-y-2 p-4">
+                            <!-- Title -->
+                            <h3 class="text-lg lg:text-2xl font-medium text-gray-200">
+                                Pirate Party vs. Blackbeard's Crew
+                            </h3>
+                            <!-- Description -->
+                            <p class="text-gray-200">
+                                Join us as we take on Blackbeard's Crew in a best-of-three match. We'll be streaming the match live on our Twitch channel, so be sure to tune in and cheer us on!
+                            </p>
+                            <!-- Date -->
+                            <time class="font-medium text-gray-200" datetime="2023-05-23">5th Feb 2023</time>
+                            <!-- Watch Button -->
+                            <a target="_blank" href="https://www.youtube.com/watch?v=ypUuTb-MO_8" class="px-4 py-2 bg-gray-200 max-w-max rounded-md">Watch Now</a>
+                        </div>
+                        <!-- Featured Image -->
+                        <picture>
+                            <!-- https://unsplash.com/photos/t6e0ntPJ1RE -->
+                            <img class="aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1587095951604-b9d924a3fda0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=3264&q=80" alt="people watching concert during night time">
+                        </picture>
+                    </article>
+
+                    <!-- Single Event -->
+                    <article data-x-show="pastEvents" class="grid grid-flow-row lg:grid-flow-col items-center bg-gradient-to-r from-blue-500 to-purple-600 rounded-md border overflow-hidden drop-shadow">
+                        <div class="flex flex-col gap-y-2 p-4">
+                            <!-- Title -->
+                            <h3 class="text-lg lg:text-2xl font-medium text-gray-200">
+                                Pirate Party Community Night
+                            </h3>
+                            <!-- Description -->
+                            <p class="text-gray-200">
+                                We'll be hosting a community night where we'll play casual matches with our fans and followers. Join our Discord server to participate!
+                            </p>
+                            <!-- Date -->
+                            <time class="font-medium text-gray-200" datetime="2023-05-23">2nd January 2023</time>
+                            <!-- Watch Button -->
+                            <a target="_blank" href="https://www.youtube.com/watch?v=H2C3Kn8_cwc" class="px-4 py-2 bg-gray-200 max-w-max rounded-md">Watch Now</a>
+                        </div>
+                        <!-- Featured Image -->
+                        <picture>
+                            <!-- https://unsplash.com/photos/EHLd2utEf68 -->
+                            <img class="aspect-[3/2] object-cover" src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2670&q=80" alt="person using computer playing FPS game">
+                        </picture>
+                    </article>
+
+                    <button data-x-html="pastEvents ? 'Hide past events' : 'Show past events'" data-x-bind="{['data-x-on:click']() { pastEvents = !pastEvents }}" class="bg-blue-500 mx-auto text-gray-200 max-w-max p-2 rounded-md hover:bg-blue-400 focus:bg-blue-500 focus:ring-1 focus:ring-blue-500 focus:ring-offset-2 border-gray-700 transition ease-in-out" type="button">View past events</button>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer></footer>
+
+    <!-- Before end of body Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
